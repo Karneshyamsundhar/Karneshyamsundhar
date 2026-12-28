@@ -18,7 +18,7 @@ Each one has a live demo, automated tests and CI. The demos run on free hosting,
 
 ### [AI Document Q&A](https://github.com/Karneshyamsundhar/ai-document-qa)
 
-<a href="https://github.com/Karneshyamsundhar/ai-document-qa"><img src="https://github.com/Karneshyamsundhar/ai-document-qa/raw/main/docs/answer.png" alt="An answer with a page citation"></a>
+<a href="https://github.com/Karneshyamsundhar/ai-document-qa"><img src="images/document-qa.png" alt="An answer with a page citation"></a>
 
 Answers questions about your PDFs and cites the page each answer came from.
 
@@ -31,7 +31,7 @@ Answers questions about your PDFs and cites the page each answer came from.
 
 ### [Application Optimization and Monitoring](https://github.com/Karneshyamsundhar/app-optimization-monitoring)
 
-<a href="https://github.com/Karneshyamsundhar/app-optimization-monitoring"><img src="https://github.com/Karneshyamsundhar/app-optimization-monitoring/raw/main/docs/demo.png" alt="Response times before and after optimization"></a>
+<a href="https://github.com/Karneshyamsundhar/app-optimization-monitoring"><img src="images/optimization.png" alt="Response times before and after optimization"></a>
 
 Takes a deliberately slow API from 4,800 ms to 7 ms (p95) in a load test, measuring each fix.
 
@@ -46,7 +46,7 @@ Takes a deliberately slow API from 4,800 ms to 7 ms (p95) in a load test, measur
 
 ### [Order Tracking](https://github.com/Karneshyamsundhar/order-tracking-app)
 
-<a href="https://github.com/Karneshyamsundhar/order-tracking-app"><img src="https://github.com/Karneshyamsundhar/order-tracking-app/raw/main/docs/orders.png" alt="A list of orders with their statuses"></a>
+<a href="https://github.com/Karneshyamsundhar/order-tracking-app"><img src="images/order-tracking.png" alt="A list of orders with their statuses"></a>
 
 Create, search and follow orders, with JWT sign-in and Admin and User roles.
 
@@ -59,7 +59,7 @@ Create, search and follow orders, with JWT sign-in and Admin and User roles.
 
 ### [Mental Health Companion](https://github.com/Karneshyamsundhar/mental-health-companion)
 
-<a href="https://github.com/Karneshyamsundhar/mental-health-companion"><img src="https://github.com/Karneshyamsundhar/mental-health-companion/raw/main/docs/mood.png" alt="A mood dashboard with a trend chart"></a>
+<a href="https://github.com/Karneshyamsundhar/mental-health-companion"><img src="images/companion.png" alt="A mood dashboard with a trend chart"></a>
 
 AI chat that spots crisis language and shows helplines, with encrypted storage and mood trends.
 
