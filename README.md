@@ -10,7 +10,7 @@
 
 ## Featured projects
 
-Each one has a live demo, automated tests and CI. The demos run on free hosting, so the first visit can take a minute.
+Each one has a live demo, automated tests and CI. The demos open at once; their free servers sleep when idle, so the first action can take up to a minute.
 
 <table>
 <tr>
@@ -24,7 +24,7 @@ Answers questions about your PDFs and cites the page each answer came from.
 
 `Python` `FastAPI` `RAG` `Docker`
 
-**[Live demo](https://ai-document-qa-dmjn.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/ai-document-qa)
+**[Live demo](https://ai-document-qa-app-sty7.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/ai-document-qa)
 
 </td>
 <td width="50%" valign="top">
@@ -37,7 +37,7 @@ Takes a deliberately slow API from 4,800 ms to 7 ms (p95) in a load test, measur
 
 `PostgreSQL` `Redis` `Locust` `Prometheus` `Grafana`
 
-**[Live demo](https://app-optimization-monitoring.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/app-optimization-monitoring)
+**[Live demo](https://app-optimization-demo.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/app-optimization-monitoring)
 
 </td>
 </tr>
@@ -52,7 +52,7 @@ Create, search and follow orders, with JWT sign-in and Admin and User roles.
 
 `Angular 18` `C#` `ASP.NET Core 8` `SQL Server`
 
-**[Live demo](https://order-tracking-app-gncm.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/order-tracking-app)
+**[Live demo](https://order-tracking-live.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/order-tracking-app)
 
 </td>
 <td width="50%" valign="top">
@@ -65,7 +65,7 @@ AI chat that spots crisis language and shows helplines, with encrypted storage a
 
 `React` `TypeScript` `Node.js` `SQL`
 
-**[Live demo](https://mental-health-companion-a9yd.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/mental-health-companion)
+**[Live demo](https://mental-health-companion-app-nwqe.onrender.com)** · [Code](https://github.com/Karneshyamsundhar/mental-health-companion)
 
 </td>
 </tr>
