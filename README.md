@@ -71,6 +71,11 @@ AI chat that spots crisis language and shows helplines, with encrypted storage a
 </tr>
 </table>
 
+## More projects
+
+- **[Distributed URL Shortener](https://github.com/Karneshyamsundhar/scalable-distributed-url-shortener)**: a working prototype with Snowflake IDs, Base62 short links, link folders and click analytics. `TypeScript` `React` `Express` `Java`
+- **[TeamFlow](https://github.com/Karneshyamsundhar/Teamflow-project-management)**: project management with task boards, incident tracking, reports and role-based access. `TypeScript` `React` `Express` `Prisma` `MySQL`
+
 ## Skills
 
 | | |
